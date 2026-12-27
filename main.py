@@ -4,6 +4,11 @@
 Writes one deterministic excuse line, in the alarm clock's own voice,
 to entry.txt in MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 Standard library only; no links, names, or personal details.
+
+Finisher note: the clock is not apologising for ringing — it rang
+smugly, on time, and did its one job. The betrayal is Snooze selling
+five-minute bribes like a loyalty program, so the excuse note blames
+the button, never the bell. Entry line unchanged.
 """
 
 import os

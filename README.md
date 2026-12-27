@@ -7,6 +7,12 @@
 A single funny excuse line, written in the alarm clock's own voice —
 the note it would hand over on its owner's behalf, blaming Snooze.
 
+## Finisher note
+
+The clock did its job — it rang smugly at dawn. The traitor is Snooze,
+taking five-minute bribes like a loyalty program for cowards, so the
+excuse note blames the button, never the bell.
+
 ## Run
 
 ```sh
